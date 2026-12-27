@@ -1,0 +1,95 @@
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+conda-env/
+.conda/
+
+# =========================
+# Python Bytecode & Caches
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Vector Databases (ChromaDB)
+# =========================
+chroma_db/
+chromadb/
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+
+# =========================
+# Local Model Weights & Caches
+# =========================
+models/
+*.bin
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.ckpt
+.huggingface/
+huggingface_cache/
+sentence_transformers_cache/
+.torch/
+.cache/
+
+# =========================
+# Secrets & Environment Files
+# =========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+secrets.toml
+.streamlit/secrets.toml
+credentials.json
+
+# =========================
+# Logs & Temporary Files
+# =========================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+tmp/
+temp/
+logs/
+
+# =========================
+# Jupyter / IDE / OS Files
+# =========================
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Exclude original source and local databases
+data/source_document.pdf
+data/*.db

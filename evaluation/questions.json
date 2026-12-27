@@ -1,0 +1,227 @@
+[
+  {
+    "id": "E01",
+    "category": "easy",
+    "question": "Who was the chairman of the Committee for Model Curriculum for CSE, and which organization is he affiliated with?",
+    "expected_answer": "Dr. Pankaj Jalote, Distinguished Professor and founding Director, IIIT-Delhi.",
+    "expected_pages": [5],
+    "expected_keywords": ["pankaj jalote", "iiit-delhi"],
+    "answerable": true
+  },
+  {
+    "id": "E02",
+    "category": "easy",
+    "question": "What is the total number of credits proposed for the four-year B.Tech/B.E. in Computer Science and Engineering program?",
+    "expected_answer": "163 credits.",
+    "expected_pages": [15],
+    "expected_keywords": ["163"],
+    "answerable": true
+  },
+  {
+    "id": "E03",
+    "category": "easy",
+    "question": "How many credits is one hour of Lecture (L) per week worth according to the curriculum?",
+    "expected_answer": "1 credit.",
+    "expected_pages": [15],
+    "expected_keywords": ["1 credit"],
+    "answerable": true
+  },
+  {
+    "id": "E04",
+    "category": "easy",
+    "question": "How many credits are allocated for two hours of Practical (P) per week?",
+    "expected_answer": "1 credit (0.5 credit per hour of practical).",
+    "expected_pages": [15],
+    "expected_keywords": ["1 credit"],
+    "answerable": true
+  },
+  {
+    "id": "E05",
+    "category": "easy",
+    "question": "What is the duration of the mandatory Induction Program offered at the start of the first year?",
+    "expected_answer": "Three weeks (3-week duration).",
+    "expected_pages": [19, 29],
+    "expected_keywords": ["three-week", "3-week", "three week", "3 week"],
+    "answerable": true
+  },
+  {
+    "id": "E06",
+    "category": "easy",
+    "question": "What is the course code and title for Data Structure and Algorithms in Semester III?",
+    "expected_answer": "PCC CS-301, Data structure and Algorithms (5 credits).",
+    "expected_pages": [29, 17, 85],
+    "expected_keywords": ["cs-301", "data structure"],
+    "answerable": true
+  },
+  {
+    "id": "E07",
+    "category": "easy",
+    "question": "What is the total number of credits in Semester VIII of the CSE curriculum?",
+    "expected_answer": "15 credits.",
+    "expected_pages": [30],
+    "expected_keywords": ["15"],
+    "answerable": true
+  },
+  {
+    "id": "E08",
+    "category": "easy",
+    "question": "Which organization published the 2022 Model Curriculum for UG Degree Course in Computer Science and Engineering?",
+    "expected_answer": "All India Council for Technical Education (AICTE), New Delhi.",
+    "expected_pages": [1, 3],
+    "expected_keywords": ["all india council for technical education", "aicte"],
+    "answerable": true
+  },
+  {
+    "id": "E09",
+    "category": "easy",
+    "question": "What does the abbreviation BSC stand for in the curriculum course codes?",
+    "expected_answer": "Basic Science Courses.",
+    "expected_pages": [15],
+    "expected_keywords": ["basic science"],
+    "answerable": true
+  },
+  {
+    "id": "E10",
+    "category": "easy",
+    "question": "What does the '^' symbol represent in the Semester I and Semester II course tables?",
+    "expected_answer": "Audit Course.",
+    "expected_pages": [29],
+    "expected_keywords": ["audit course"],
+    "answerable": true
+  },
+  {
+    "id": "H01",
+    "category": "hard",
+    "question": "Which subjects are included in Semester I of the CSE curriculum, including their course codes, total credits, and whether any is an audit course?",
+    "expected_answer": "BSC-101 Physics-I (5), BSC-102 Mathematics-I (4), ESC-101 Basic Electrical Engineering (5), ESC-102 Engineering Graphics & Design (3), HSMC-102 Design Thinking (1), AU-101 IDEA Lab Workshop (0, Audit Course). Total: 18 credits.",
+    "expected_pages": [29],
+    "expected_keywords": ["bsc-101", "bsc-102", "esc-101", "esc-102", "hsmc-102", "au-101", "18", "audit"],
+    "answerable": true
+  },
+  {
+    "id": "H02",
+    "category": "hard",
+    "question": "What are the five micro specializations listed in the CSE Model Curriculum report?",
+    "expected_answer": "Software Engineering, Machine Learning, Distributed and Cloud Systems, Human-Computer Interaction (HCI), and Advanced Mobile Communications / 5G Micro Specialization.",
+    "expected_pages": [11, 26],
+    "expected_keywords": ["software engineering", "machine learning", "distributed", "cloud", "human-computer interaction", "hci", "5g"],
+    "answerable": true
+  },
+  {
+    "id": "H03",
+    "category": "hard",
+    "question": "How are the 163 total credits broken down across the course categories for CSE students?",
+    "expected_answer": "HSMC: 16, Basic Science: 23, Engineering Science: 29, Professional Core: 59, Professional Electives: 12, Open Electives: 9, Project/Seminar/Internship: 15, Mandatory Courses: non-credit.",
+    "expected_pages": [15],
+    "expected_keywords": ["16", "23", "29", "59", "12", "9", "15"],
+    "answerable": true
+  },
+  {
+    "id": "H04",
+    "category": "hard",
+    "question": "Explain the three-digit course level coding scheme described in the curriculum.",
+    "expected_answer": "Odd numbers are for odd semester courses and even numbers for even semester courses; the hundreds digit signifies the year (101/102 first year, 201/202 second year, 301/302 third year).",
+    "expected_pages": [16],
+    "expected_keywords": ["odd", "even", "hundred", "year"],
+    "answerable": true
+  },
+  {
+    "id": "H05",
+    "category": "hard",
+    "question": "What are the requirements for a student to exit with a Certificate in Computer Science versus a BSc in Computer Science according to Appendix 4?",
+    "expected_answer": "Certificate: 50% of B.Tech credits and 50% of CSE program core courses (plus optional CGPA). BSc: 75% of B.Tech credits, at least 3 years in the program, and 100% of CSE core program courses (plus optional CGPA).",
+    "expected_pages": [197],
+    "expected_keywords": ["50%", "75%", "3 years", "100%"],
+    "answerable": true
+  },
+  {
+    "id": "H06",
+    "category": "hard",
+    "question": "What is the suggested time limit for re-enrolling to transfer all credits after exiting with a Certificate or BSc in Computer Science?",
+    "expected_answer": "Within a limited period, suggested as 3 years of exiting.",
+    "expected_pages": [197],
+    "expected_keywords": ["3 years"],
+    "answerable": true
+  },
+  {
+    "id": "H07",
+    "category": "hard",
+    "question": "Compare the total credits and mandatory non-credit courses in Semester IV and Semester V.",
+    "expected_answer": "Semester IV: 21 credits with MC Environmental Sciences (0 credits). Semester V: 20 credits with MC Constitution of India/Essence of Indian Knowledge Tradition (0 credits).",
+    "expected_pages": [29, 30],
+    "expected_keywords": ["21", "20", "environmental sciences", "constitution of india"],
+    "answerable": true
+  },
+  {
+    "id": "H08",
+    "category": "hard",
+    "question": "What are the essential learning outcomes of the Introduction to Database Systems course (PCC CS-505)?",
+    "expected_answer": "1. Design/implement DB schema using RDBMS concepts. 2. Write SQL queries of various complexities. 3. Write application programs using a DB backend. 4. Understand DBMS internals (storage, indexing, query/transaction processing, concurrency, recovery). 5. Awareness of non-relational systems.",
+    "expected_pages": [119],
+    "expected_keywords": ["rdms", "rdbms", "sql", "indexing", "concurrency"],
+    "answerable": true
+  },
+  {
+    "id": "H09",
+    "category": "hard",
+    "question": "Which courses are recommended in Semester VI of the CSE curriculum and what are the total credits?",
+    "expected_answer": "PCC CS-601 Computer Networks (5), PEC CS-601 Introductory Cyber Security (5), PEC Elective-I (3), PEC Elective-II (3), PCC CS-504 Theory of Computation (4), PROJ CS-601 Project-1 (3). Total: 23 credits.",
+    "expected_pages": [30],
+    "expected_keywords": ["computer networks", "cyber security", "theory of computation", "project-1", "23"],
+    "answerable": true
+  },
+  {
+    "id": "H10",
+    "category": "hard",
+    "question": "What core course serves as the base course for the Software Engineering Micro Specialization, and who prepared that specialization?",
+    "expected_answer": "Base course: Advance Programming. Prepared by Pankaj Jalote (IIIT-Delhi), Raghu Reddy (IIIT Hyderabad), Vinay Kulkarni (TCS), and Meenakshi Dsouza (IIIT Bangalore).",
+    "expected_pages": [170, 171],
+    "expected_keywords": ["advance programming", "pankaj jalote", "raghu reddy", "vinay kulkarni", "meenakshi dsouza"],
+    "answerable": true
+  },
+  {
+    "id": "U01",
+    "category": "unanswerable",
+    "question": "What is the annual tuition fee and hostel fee structure for B.Tech CSE students?",
+    "expected_answer": "Not present in the document; model must abstain.",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "U02",
+    "category": "unanswerable",
+    "question": "What is the minimum attendance percentage required to appear for semester final examinations?",
+    "expected_answer": "Not present in the document; model must abstain.",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "U03",
+    "category": "unanswerable",
+    "question": "What was the average placement package offered to CSE graduates in 2022?",
+    "expected_answer": "Not present in the document; model must abstain.",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "U04",
+    "category": "unanswerable",
+    "question": "What is the library fine per day for overdue textbooks?",
+    "expected_answer": "Not present in the document; model must abstain.",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "U05",
+    "category": "unanswerable",
+    "question": "What is the hostel mess refund policy during summer vacation?",
+    "expected_answer": "Not present in the document; model must abstain.",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "answerable": false
+  }
+]
